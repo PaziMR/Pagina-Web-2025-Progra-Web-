@@ -1,0 +1,49 @@
+$color-border: #FFB3B3;
+$color-footer: #ffc3c3;
+$color-importantes: #FC7C7C;
+$color-boton-fondo: #FFF3E4;
+$color-border: #FFB3B3;
+$letra: #462d20;
+$pad-principal: 10px;
+
+.formulario-contacto{
+    padding: $pad-principal + 10;
+    border: 1px solid $color-border;
+    border-radius: 8px;
+    background: $color-footer;
+}
+
+.formulario-contacto input{
+    cursor: pointer;
+}
+
+.botones-contacto{
+    display: flex;
+    justify-content: flex-end;
+}
+
+button.btn.btn-primary{
+    background-color: $color-boton-fondo;
+    border: 3px solid $color-border;
+    padding: $pad-principal - 5;
+    margin: 0 20px 0 0;
+    color: $letra;
+}
+
+button.btn.btn-primary:hover{
+    background-color: $color-border;
+    color: white;
+}
+
+#limpiar-campos{
+    background-color: $color-boton-fondo;
+    border: 3px solid $color-border;
+    padding: $pad-principal - 5;
+    margin: 0 20px 0 0;
+    color: $letra;
+    #limpiar-campos:hover{
+        background-color: $color-border;
+        color: white;
+    }
+}
+

@@ -1,0 +1,96 @@
+.formulario-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario-login form{
+    padding: 25px;
+    text-align: center;
+    width: 100%;
+}
+
+.inputs-login{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 10px 10px 30px 10px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #FFC3C3;
+}
+
+.he-loginform h3{
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.inputs-login label{
+    margin: 10px 0 5px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.inputs-login input{
+    border-radius: 10px;
+    padding: 10px;
+    border: 2px solid #FFB3B3;
+}
+
+.crear-cuenta{
+    font-size: 18px;
+    margin: 10px;
+}
+
+.crear-cuenta a{
+    color: #fc5959;
+}
+.crear-cuenta p{
+    padding: 10px;
+}
+
+.button-login button{
+    background-color: #FFC3C3;
+    border-color: #FFB3B3;  
+    width: 50%;
+    font-size: 16px; 
+    padding: 10px; 
+    border-radius: 10px; 
+    font-size: 16px;
+}
+
+.container-texto-login{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px 0 5px 0;
+    align-items: center;
+    justify-items: center;
+    background: #FFC3C3;
+    border-radius: 15px;
+    margin: 35px;
+}
+
+.container-texto-login .imagen-login{
+    margin-left: 80px;
+}
+
+.container-texto-login .imagen-login img{
+    border-radius: 30px;
+    width: 50%;
+    height: auto;
+}
+
+.container-texto-login .texto-login{
+    padding: 65px;
+    margin-right: 50px;
+    text-align: center;
+}
+
+.container-texto-login .texto-login p{
+    margin: auto;
+}
+
+.texto-login h2{
+    font-size: 20px;
+    margin-bottom: 20px;
+}

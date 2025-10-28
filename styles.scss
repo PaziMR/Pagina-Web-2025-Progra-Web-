@@ -1,0 +1,142 @@
+@use 'index.scss';
+@use 'nosotros.scss';
+@use 'contacto.scss';
+@use 'login.scss';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+$color-letra: #462d20;
+$color-fondo: #FBE9E7;
+$tamaño-letra: 16px;
+$color-importantes: #FC7C7C;
+$color-border: #FFB3B3;
+$box-shadow: #E7D4;
+$color-footer: #ffc3c3;
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family:"Montserrat", sans-serif;
+    font-size: $tamaño-letra;
+}
+
+body{
+    background: $color-fondo;
+}
+
+#minombre{
+    color: $color-importantes;
+    font-size: $tamaño-letra + 1;
+}
+
+.cursiva{
+    font-style: italic;
+    font-size: 17px;
+}
+
+.underline{
+    text-decoration: underline;
+    font-size: 17px;
+}
+
+.negrita{
+    font-weight: 600;
+    font-size: 17px;
+}
+
+
+/*navbar*/
+.header{
+    height: 85px;
+    margin: 5px 35px;
+    padding: 0 5%;
+}
+
+.navbar-color {
+    background: #FFF3E4;
+    border: 2px solid $color-border;
+    border-radius: 10px;
+    padding: 0 5%;
+    box-shadow: 4px 4px 4px $box-shadow;
+}
+
+.navbar-collapse {
+    background: #FFF3E4;
+    padding: 10px;
+    border: none;
+}
+
+#idlogo-nav{
+    width: 70px;
+    gap: 10px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+//anidacion prueba
+.header .navbar {
+    li {
+        display: inline-block;
+        list-style: none;
+        padding: 0px 20px;
+        text-decoration: none;
+        margin: 10px 10px;
+    }
+    li:hover {
+        border-bottom: 2px solid $color-border;
+    }
+    a {
+        font-weight: 500;
+        text-decoration: none;
+    }
+}
+
+
+@mixin banners(){
+    width: 100%;
+    height: 550px;
+    padding: 35px;
+    border-radius: 50px;
+}
+
+.banner-arriba img{
+    @include banners();
+} 
+.banner-abajo img{
+    @include banners();
+}
+
+/*footer */
+.container-footer{
+    background-color: $color-footer;
+    border: 2px solid $color-border;
+    border-radius: 5px;
+}
+
+#derechos-de-autor{
+    display: flex;
+    justify-content: center;
+    background: $color-footer;
+    border: 2px solid $color-border;
+    border-radius: 10px;
+    margin: 5px 0;
+    padding: 20px;
+
+    p {
+        color: #4B2E2E;
+    }
+}
+
+// media queri del styles.css
+@media screen and (max-width: 800px){
+    .maps iframe {
+        width: 100%;
+        height: 450px;
+    }
+
+    .banner-arriba img, .banner-abajo img, .banner-chibis img{
+        width: 100%;
+        height: 350px;  
+    }
+}

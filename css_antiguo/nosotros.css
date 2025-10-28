@@ -1,0 +1,98 @@
+.img-fluid{
+    width: auto;
+    height: auto;
+}
+
+.iconitos img{
+    width: 30px;
+}
+
+.footer-link{
+    color: #4B2E2E;
+}
+
+.footer-link:hover{
+    color: #FC7C7C;
+}
+
+.btn.btn-primary.boton-nosotros{
+    background-color: #FFF3E4;
+    border: 3px solid #FFB3B3;
+    color: #462d20;
+}
+
+.btn.btn-primary.boton-nosotros:hover{
+    background-color: #FFB3B3;
+    border: 3px solid #FFF3E4;
+    color: white;
+}
+
+
+.sobremi-vision{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    gap: 20px;
+}
+
+.contenido-sobremi h2{
+    font-size: 25px;
+    padding: 10px;
+}
+
+.contenido-sobremi p{
+    font-size: 18px;
+    padding: 15px;
+}
+
+.imagen-sobremi img{
+    width: 600px;
+    height: 550px;
+    border-radius: 20px;
+}
+
+.iconos{
+    display: flex;
+    border-radius: 10px;
+    margin: 15px 35px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #FFB3B3;
+    background: #ffc3c3;
+    width: 95%;
+    flex-wrap: wrap; /*se acomodan solitos*/
+    gap: 100px;
+}
+
+.iconos img{
+    width: 100px;
+}
+
+.seccion-maps{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    width: 95%;
+    padding: 10px;
+    gap: 20px;
+    margin: 30px 0 30px 0;
+}
+
+.maps iframe{
+    width: 500px;
+    height: 350px;
+    border: none;
+    border-radius: 20px;
+}
+
+.texto-maps p{
+    font-size: 18px;
+    text-align: right;
+    padding: 0px;
+}

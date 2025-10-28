@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paz Morales Arte Digital - Inicio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles2.css">
+</head>
+
+<body onLoad="initClock()">
+    <header class="header">
+        <nav class="navbar navbar-color navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/dibujo_paz.jpeg" alt="logo Paz (@pazita_art)" width="50" class="rounded-circle">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="banner-arriba">
+            <img src="img/banner-principal.jpg" alt="Banner de flores">
+        </div>
+
+        <!-- LO PRINCIPAL DE LA PÁGINA, EL ASIDE ESTA IGUAL QUE ANTES-->
+        <div class="row">
+            <div class="aside-flex col-md-3">
+                <div class="aside-texto">
+                    <h2 class="text-center p-2"><span class="underline">Algunas Manualidades</span></h2>
+                    <p>Si bien, mi enfoque principal es relacionado al dibujo, no está demás enfatizar en los diferentes áreas del arte como porcelana, crochet, también realizo esmaltado permanente, arcilla, bordado, entre otros.</p>
+                </div>
+
+                <div class="aside-imagen1">
+                    <img src="img/PikachuPorcelana.jpeg" alt="Dibujo Digital Paz Morales" class="img-manualidad1 img-manualidad">
+                </div>
+
+                <div class="aside-imagen2">
+                    <img src="img/KuromiCrochet.jpeg" alt="Dibujo Digital Paz Morales" class="img-manualidad2 img-manualidad">
+                </div>
+
+                <div class="aside-imagen3">
+                    <img src="img/Esmaltado.jpeg" alt="Dibujo Digital Paz Morales" class="img-manualidad3 img-manualidad">
+                </div>
+            </div>
+        
+            <div class="col-md-8">
+                <div class="m-6 h-40 m-2">
+                    <div class="card-body card-derecha-arriba p-5 text-center mb-4">
+                        <span><h1 class="card-title">Mis Dibujos Digitales</h1></span>
+                        <p class="card-text">Bienvenid@ a mi colección de dibujos digitales.</p>
+                        <p class="card-text">Mi nombre es <span id="minombre">Paz Morales Retamal</span> y suelo realizar diferentes tipos de <span class="negrita">manualidades</span> como porcelana, crochet, fieltro con aguja, arcilla, bordados y más, pero aquí <span class="cursiva">principalmente encontrarás lo que es el dibujo digital,</span> exceptuando la posible sección que corresponda a manualidades, que ahí se encontrarán diferentes de mis trabajos.<br> <br> <br>
+                        En mi tiempo además de jugar videojuegos, suelo realizar este tipo de actividades y me gusta poder crear dibujos que nacen desde mi creatividad y poder regalarlos o mostrarlos al mundo.</p>
+                    </div>
+                </div>
+                <div class="m-1">
+                    <div class="card-body card-derecha-abajo text-center mt-4">
+                        <div class="row">
+                            <div class="timelapse col-md-6 p-5">
+                                <video controls class="w-100 rounded">
+                                    <source src="img/timelapse.mp4" type="video/mp4">
+                                    Tu navegador no soporta el video.
+                                </video>
+                            </div>
+                            <div class="col-md-6 p-5">
+                                <img src="img/dibujo_paz.jpeg" class="img-fluid rounded" alt="Dibujo Digital Paz Morales">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container contenedor-centroindex text-center">
+            <h3 class="text-center p-3">¿Qué tipos de comisiones ofrezco?</h3>
+            <button type="button" class="btn btn-light boton-comisiones">Muéstrame otras opciones</button>
+        </div>
+        <div class="row flex-lg-row align-items-center">
+            <div class="col col-lg-12 d-flex justify-content-center border shadow-lg">
+                <div class="card my-4" style="width: 30em;">
+                    <img src="img/chibi-comision.jpg" class="card-img-top-index" alt="Comisión Chibi">
+                    <div class="card-body">
+                        <p class="card-text text-center">Comisiones Chibis</p>
+                        <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasChibis" role="button" aria-controls="offcanvasChibis">Quiero saber más</a>
+
+                        <div class="offcanvas offcanvas-start" id="offcanvasChibis" aria-labelledby="offcanvasChibisLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="offcanvasExampleLabel">Comisiones Chibis</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div>
+                                <p>Las comisiones chibis hacen referencia a dibujos ya sea de personajes creados por personas, personajes de juegos o ya existentes o incluso personas reales (como el ejemplo que se muestra en mi página) en forma mucho más tierna y simplificada. En mi caso ofrezco iconos, cuerpo completos con detalles como animales, escenarios y más. Además si deseas puede ir agregado con otro chibi o algún fondo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row flex-lg-row align-items-center">
+            <div class="col col-lg-12 d-flex justify-content-center border shadow-lg ">
+                <div class="card my-4" style="width: 30em;">
+                    <img src="img/perritos2-comision.jpg" class="card-img-top-index" alt="Comisión Chibi">
+                    <div class="card-body">
+                        <p class="card-text text-center">Comisiones de Mascotas</p>
+                        <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasMascotas" role="button" aria-controls="offcanvasMascotas">Quiero saber más</a>
+
+                        <div class="offcanvas offcanvas-start" id="offcanvasMascotas" aria-labelledby="offcanvasMascotasLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="offcanvasExampleLabel">Comisiones de Mascotas</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div>
+                                <p>Las comisiones de mascotas se basan principalmente en darle un espacio importante a tu mascota a través del dibujo, comunmente suelo dibujarlas con un lazo en donde tiene adentro escrito el nombre de tu mascota. No soy tan experta en este tipo de comisiones pero no está de más recalcar que son realizadas con mucho cariño e intentando que sean lo más parecidas posibles a la imagen de referencia entregada.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row flex-lg-row align-items-center">
+            <div class="col col-lg-12 d-flex justify-content-center border shadow-lg m-4">
+                <div class="card my-4" style="width: 30em;">
+                    <img src="img/cuerpo-medio.jpg" class="card-img-top-index" alt="Comisión de cuerpo medio">
+                    <div class="card-body">
+                        <p class="card-text text-center">Comisiones de Cuerpo Medio</p>
+                        <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasCuerpoMedio" role="button" aria-controls="offcanvasCuerpoMedio">Quiero saber más</a>
+
+                        <div class="offcanvas offcanvas-start" id="offcanvasCuerpoMedio" aria-labelledby="offcanvasCuerpoMedioLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title3" id="offcanvasExampleLabel">Comisiones de Cuerpo Medio</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <div>
+                                <p>Las comisiones de cuerpo medio se centran ya sea en la persona o el personaje que se está dibujando y/o de algún elemento que lo acompañe, como en este caso, un gato de color gris. No tiene mayor descripción más que centrarse solamente en la parte superior de la cintura.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel opacidad-carousel">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/chibis.jpeg" class="d-block w-100" alt="Dibujo Chibis">
+                    </div>
+                <div class="carousel-item">
+                    <img src="img/pompompurin2.png" class="d-block w-100" alt="Dibujo Pompompurin">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/Hornet.jpeg" class="d-block w-100" alt="Dibujo Hornet">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+        </div>
+        <div class="container-fluid contenedor-gatos text-center">
+            <h4 class="px-2 my-2"> Muchas gracias por ver mi pagina web. <br> Haz llegado al final, así que te dejo de regalo una imagen de un gato, sonrie :3."</h4>
+            <button class="btn btn-light botoncito-gato m-2"> Haz click aqui para ver la imagen de tu gato</button>
+            <div class="row flex-lg-row align-items-center justify-content-center">
+                <div class="card col-12 col-lg-6 d-flex justify-content-center gato1">
+                    <div class="card-body" id="gatos">
+                        <p class="text">Cargando foto de gatito...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container-fluid container-footer py-3">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-md-6 text-start">
+                    <div id="timedate">
+                        <span id="mon">October</span>
+                        <span id="d">14</span>,
+                        <span id="y">2025</span><br />
+                        <span id="h">13</span> :
+                        <span id="m">36</span> :
+                        <span id="s">57</span> :
+                        <span id="mi">291</span>
+                        <p class="mb-0">&copy; Paz Morales Retamal 2025</p>
+                    </div>
+                </div>
+            <div class="col-md-6 text-end">
+                <a href="https://www.facebook.com/" class="px-3"><img src="img/facebook_icon.png" alt="facebook icono" width="35px"></a>
+                <a href="https://www.instagram.com/pazita_art/#" class="px-3"><img src="img/Instagram_icon.png" alt="Instagram icono" width="35px"></a>
+                <a href="https://wa.me/56955555555" class="px-3"><img src="img/whatsapp_icon.png" alt="Whatsapp icono" width="35px"></a><br>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
